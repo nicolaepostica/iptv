@@ -1,0 +1,21 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="Moldova1.md" tvg-name="Moldova 1" tvg-logo="https://i.imgur.com/ZbQY56v.png" tvg-country="MD" group-title="Moldova",Moldova 1
+https://www.tvkaista.net/stream-forwarder/get.php?x=Moldova1
+#EXTINF:-1 tvg-id="Moldova2.md" tvg-name="Moldova 2" tvg-logo="https://i.imgur.com/Hv6Nk8A.png" tvg-country="MD" group-title="Moldova",Moldova 2
+https://www.tvkaista.net/stream-forwarder/get.php?x=Moldova2
+#EXTINF:-1 tvg-id="PublikaTV.md" tvg-name="Publika TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b7/Publika_logo_%282017%29.png" tvg-country="MD" group-title="Moldova",Publika TV
+https://livebeta.publika.md/LIVE/P/6810.m3u8
+#EXTINF:-1 tvg-id="VoceaBasarabieiTV.md" tvg-name="Vocea Basarabiei" tvg-logo="https://i.imgur.com/irP8QLs.png" tvg-country="MD" group-title="Moldova",Vocea Basarabiei
+https://storage.voceabasarabiei.md/hls/vocea_basarabiei.m3u8
+#EXTINF:-1 tvg-id="Canal2.md" tvg-name="Canal 2 Ⓖ" tvg-logo="https://upload.wikimedia.org/wikipedia/ro/7/7f/Logo_Canal_2.png" tvg-country="MD" group-title="Moldova",Canal 2 Ⓖ
+https://livebeta.publika.md/LIVE/2/index.m3u8
+#EXTINF:-1 tvg-id="Canal3.md" tvg-name="Canal 3 Ⓖ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Canal_3.svg/640px-Canal_3.svg.png" tvg-country="MD" group-title="Moldova",Canal 3 Ⓖ
+https://livebeta.publika.md/LIVE/3/index.m3u8
+#EXTINF:-1 tvg-id="Prime.md" tvg-name="Prime Ⓖ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/70/Prime.png" tvg-country="MD" group-title="Moldova",Prime Ⓖ
+https://livebeta.publika.md/LIVE/1/600.m3u8
+#EXTINF:-1 tvg-id="TVRMoldova.md" tvg-name="TVR Moldova Ⓖ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/TVR_Moldova_Logo_2022.svg/640px-TVR_Moldova_Logo_2022.svg.png" tvg-country="MD" group-title="Moldova",TVR Moldova Ⓖ
+https://mn-nl.mncdn.com/tvrmoldova_new/smil:tvrmoldova_new.smil/chunklist_b6096000.m3u8
+#EXTINF:-1 tvg-id="SorTV.md" tvg-name="Sor TV" tvg-logo="https://i.imgur.com/BcfZgD8.png" tvg-country="MD" group-title="Moldova",Sor TV
+http://188.237.212.16:8888/live/cameraFeed.m3u8
+#EXTINF:-1 tvg-id="BaltiTV.md" tvg-name="Bălți TV" tvg-logo="https://i.imgur.com/S1vEqZp.png" tvg-country="MD" group-title="Moldova",Bălți TV
+https://hls.btv.md/hls/live2.m3u8
