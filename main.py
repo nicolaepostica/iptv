@@ -486,5 +486,17 @@ def main():
     log.info("Done. %d live channels in playlists/playlist.m3u8.", len(combined))
 
 
+def run_all():
+    """Entry point: build playlists for all countries."""
+    sys.argv = ["iptv"]
+    main()
+
+
+def update():
+    """Entry point: update playlists for US, GB, RO, RU, MD."""
+    sys.argv = ["iptv", "--countries", "US,GB,RO,RU,MD"]
+    main()
+
+
 if __name__ == "__main__":
     main()
